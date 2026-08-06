@@ -103,8 +103,8 @@
     "options": [
       { "text": "are" },
       { "text": "were" },
-      { "text": "have" },
-      { "text": "is" }
+      { "text": "is" },
+      { "text": "has" }
     ],
     "answer": 3
   },
